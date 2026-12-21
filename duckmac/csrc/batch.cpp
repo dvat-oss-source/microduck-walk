@@ -81,7 +81,9 @@ class Pool {
   explicit Pool(int n) : n_(n) {
     for (int i = 0; i < n; ++i) {
       th_.emplace_back([this, i] {
+#ifdef __APPLE__
         pthread_set_qos_class_self_np(QOS_CLASS_USER_INITIATED, 0);
+#endif
         uint64_t seen = 0;
         for (;;) {
           std::function<void(int)> job;

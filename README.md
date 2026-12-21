@@ -1,5 +1,7 @@
 # microduck-walk
 
+**Jump experiment** — [Train and evaluate a one-hop controller](JUMP.md) using a pinned Hugging Face policy and the existing walking policy in simulation.
+
 PPO velocity-tracking walking policies for Pollen Robotics' **microduck**, a 14-DoF, ~25 cm biped driven by Dynamixel XL330 servos. All training is in simulation, with domain randomization over servo and supply-voltage behavior.
 
 ![walk, get pushed over, stand up, walk down steps](media/loop.gif)

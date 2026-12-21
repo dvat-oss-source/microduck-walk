@@ -1,0 +1,34 @@
+{
+  "sha256": "abd6db1bca2f2a583508cfd9a6fd144a7cce65b302827b9b9a0c5227fc2acae9",
+  "args": {
+    "seed": 1042,
+    "threads": 2,
+    "validation": 128,
+    "population": 16,
+    "trials": 8,
+    "generations": 0,
+    "load": "reports/jump.json",
+    "output": "reports/jump_check.json"
+  },
+  "baseline": {
+    "score": 2.066585443105281,
+    "success": 0.2109375,
+    "stable": 0.7578125,
+    "reset": 0.0703125,
+    "ready": 0.9921875,
+    "peak_mm": 25.184187026270706
+  },
+  "gains": {
+    "hip_pitch": 0.9805453739870882,
+    "knee": 1.0397124007431535,
+    "ankle": 1.033121804798142
+  },
+  "candidate": {
+    "score": 2.1223321752621365,
+    "success": 0.2109375,
+    "stable": 0.7734375,
+    "reset": 0.0390625,
+    "ready": 0.9921875,
+    "peak_mm": 25.63084837172889
+  }
+}
